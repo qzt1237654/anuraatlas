@@ -1,0 +1,11 @@
+^README[.]Rmd$
+^README[.]md$
+^analysis$
+^scripts$
+^deployment$
+^deploy$
+^report$
+^\.github$
+^\.git(ignore|attributes)?$
+^.*[.]Rproj$
+^\.Rproj[.]user$

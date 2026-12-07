@@ -1,0 +1,27 @@
+ANURAN CALLS (MFCCs) | DATA ATTRIBUTION
+
+Colonna, J., Nakamura, E., Cristo, M., and Gordo, M. (2015). Anuran Calls
+(MFCCs) [Dataset]. UCI Machine Learning Repository.
+https://doi.org/10.24432/C5CC9H
+
+Kaggle mirror: Yasir Hussein Shakir, Anuran Calls (MFCCs), version 2,
+12 November 2021. https://www.kaggle.com/datasets/yasserhessein/anuran-calls-mfccs
+Versioned API: https://www.kaggle.com/api/v1/datasets/download/yasserhessein/anuran-calls-mfccs?datasetVersionNumber=2
+
+Readme.txt is the original data authors' description from the Kaggle archive.
+The unmodified Frogs_MFCCs.csv was verified to match the originating UCI
+file byte for byte. SHA-256:
+8b161e8d8535b871043cce7ecb7a3496e4b8baef377f1fe9bd4bc91b6effca38
+
+The creators distribute the dataset under Creative Commons Attribution 4.0
+International: https://creativecommons.org/licenses/by/4.0/
+The Kaggle mirror does not specify a separate license. The package's MIT
+software license covers original code. The supplied source CSV and example
+rows retain the source credit and CC BY 4.0 license.
+
+example_calls.csv selects the first syllable in source order for each of
+the ten source species and removes the label/record columns. The rows are
+ordered by source species with the original coefficient values. In the
+first nine column headers a space was removed. example_key.csv records
+the original 1-based data-row index (excluding the header), RecordID and
+reference species for each example. Original species spelling is retained.
