@@ -16,5 +16,5 @@ Depends: R (>= 4.3.0)
 Imports: stats, utils, xgboost (>= 3.2.0)
 Suggests: DT, shiny, knitr, remotes
 URL: https://github.com/qzt1237654/anuraatlas,
-    https://bio2468844.shinyapps.io/anura-atlas/
+    https://yihuixu24.shinyapps.io/Bio215_Frog_call_database/
 BugReports: https://github.com/qzt1237654/anuraatlas/issues
