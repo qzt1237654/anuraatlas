@@ -106,7 +106,7 @@ species on held-out recordings</figcaption>
 
 ## Open the Shiny atlas
 
-Open the [public Anura Atlas website](https://bio2468844.shinyapps.io/anura-atlas/) or launch the same app from the installed package.
+Open the [public Anura Atlas website](https://yihuixu24.shinyapps.io/Bio215_Frog_call_database/) or launch the same app from the installed package.
 
 ``` r
 install.packages(c("shiny", "DT")) # Once per R installation

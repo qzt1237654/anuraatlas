@@ -63,7 +63,7 @@ A second, nested recording-level analysis held out each of the 60 recordings onc
 
 ## Open the Shiny atlas
 
-Open the [public Anura Atlas website](https://bio2468844.shinyapps.io/anura-atlas/) or launch the same app from the installed package.
+Open the [public Anura Atlas website](https://yihuixu24.shinyapps.io/Bio215_Frog_call_database/) or launch the same app from the installed package.
 
 ```{r app, eval=FALSE}
 install.packages(c("shiny", "DT")) # Once per R installation
